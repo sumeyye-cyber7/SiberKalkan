@@ -1,11 +1,22 @@
 # Sample Snack app
+# 🛡️ Siber Kalkan
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+**Siber Kalkan**, temel siber güvenlik bilgilerini ölçmek ve pekiştirmek amacıyla geliştirilmiş, Android uyumlu mobil test uygulamasıdır.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## 📱 Uygulama Hakkında
+Bu proje React Native (Expo) altyapısı ile geliştirilmiştir ve kurulum gerektirmeden hem telefon üzerinden hem de tarayıcı aracılığıyla kolayca test edilip çalıştırılabilir.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## 🚀 Nasıl Çalıştırılır?
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+### 1. Bilgisayarda Tarayıcı Üzerinden Çalıştırma (Expo Snack)
+Bilgisayarınıza herhangi bir program veya kurulum yapmadan, projenin **Expo Snack** bağlantısını tarayıcınızda açarak doğrudan sağ taraftaki sanal cihaz (Android / Web önizleme) üzerinden uygulamayı çalıştırıp test edebilirsiniz.
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+### 2. Telefonda Çalıştırma (Expo Go)
+1. Android cihazınıza Google Play Store üzerinden **Expo Go** uygulamasını indirin.
+2. Projenin Expo Snack sayfasındaki QR kodu açın.
+3. Expo Go içerisinden QR kodu okutarak uygulamayı doğrudan telefonunuzda başlatın.
+
+## 🛠️ Kullanılan Teknolojiler
+* **React Native**
+* **Expo / Expo Snack / Expo Go**
+* **JavaScript**
